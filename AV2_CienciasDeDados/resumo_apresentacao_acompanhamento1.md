@@ -38,4 +38,4 @@ Por isso, a estratégia não é remover automaticamente essas colunas, e sim tra
 
 ## Conclusão
 
-A EDA mostrou que qualidade geral, área, garagem, porão, ano de construção/reforma e bairro são fatores muito relevantes para prever o preço. A limpeza proposta preserva informações de negócio e prepara a base para a construção do pipeline no Acompanhamento 2.
+A EDA mostrou que qualidade geral, área, garagem, porão, ano de construção/reforma e bairro são fatores muito relevantes para prever o preço. A limpeza proposta preserva informações de negócio e prepara a base para a construção do pipeline no Modelagem preliminar.
